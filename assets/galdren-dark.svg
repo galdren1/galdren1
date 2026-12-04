@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="390" viewBox="0 0 1280 390" role="img" aria-labelledby="title">
+<title id="title">GALDREN | Independent digital studio</title>
+
+<defs>
+  <linearGradient id="fade" x2="1" y2="0">
+    <stop stop-color="#121416"/>
+    <stop offset="1" stop-color="#121416" stop-opacity="0"/>
+  </linearGradient>
+  <clipPath id="bounds"><rect x="1" y="1" width="1278" height="388" rx="24"/></clipPath>
+</defs>
+<g clip-path="url(#bounds)">
+  <rect width="1280" height="390" fill="#121416"/>
+  <path d="M790 390L1040 0H1102L852 390Z" fill="#52575d" opacity=".18"/>
+  <g fill="none" stroke="#52575d" stroke-width="1"><path d="M790 390L1040 0"/>
+<path d="M821 390L1071 0"/>
+<path d="M852 390L1102 0"/>
+<path d="M883 390L1133 0"/>
+<path d="M914 390L1164 0"/>
+<path d="M945 390L1195 0"/>
+<path d="M976 390L1226 0"/>
+<path d="M1007 390L1257 0"/>
+<path d="M1038 390L1288 0"/>
+<path d="M1069 390L1319 0"/>
+<path d="M1100 390L1350 0"/>
+<path d="M1131 390L1381 0"/>
+<path d="M1162 390L1412 0"/></g>
+  <rect x="770" width="390" height="390" fill="url(#fade)"/>
+</g>
+<rect x="1" y="1" width="1278" height="388" rx="24" fill="none" stroke="#34383c" stroke-width="2"/>
+<path d="M78 115H800M78 295H800" fill="none" stroke="#34383c" stroke-width="2"/>
+<path transform="translate(78 47) scale(.43)" d="M90 8H34L8 34V67L33 92H90V49H48V62H75V78H39L23 62V40L40 22H90Z" fill="#f7f7f7"/>
+<text x="137" y="77" fill="#b9bdc2" font-family="Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="3">INDEPENDENT DIGITAL STUDIO</text>
+<g transform="translate(78 142) scale(1.48)" fill="#f7f7f7" fill-rule="evenodd"><path transform="translate(0 0)" d="M60 0H19L0 19V58L18 76H60V33H32V45H46V63H24L14 53V24L25 13H60Z"/><path transform="translate(74 0)" d="M23 0H40L63 76H49L44 59H18L13 76H0ZM22 46H40L31 15Z"/><path transform="translate(148 0)" d="M0 0H14V63H55V76H0Z"/><path transform="translate(222 0)" d="M0 0H44L63 19V57L44 76H0ZM14 13V63H38L49 52V24L38 13Z"/><path transform="translate(296 0)" d="M0 0H46L62 16V35L48 49L64 76H48L33 51H14V76H0ZM14 13V38H40L48 30V21L40 13Z"/><path transform="translate(370 0)" d="M0 0H57V13H14V31H49V44H14V63H57V76H0Z"/><path transform="translate(444 0)" d="M0 0H14L48 52V0H62V76H48L14 24V76H0Z"/></g>
+<path d="M78 295H129" stroke="#f7f7f7" stroke-width="3"/>
+
+</svg>
