@@ -1,37 +1,50 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/galdren-dark.svg">
-  <img src="assets/galdren-light.svg" alt="GALDREN | Independent digital studio" width="1280">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/studio-dark.webp">
+  <img src="assets/studio-light.webp" alt="GALDREN STUDIO" width="1000">
 </picture>
 
-**Building digital products with purpose.**
+Независимая студия. Разрабатываем веб-платформы, приложения для Windows и Telegram-ботов.
 
-## About
+[Сайт студии](https://galdren.duckdns.org/) · [Портфолио](https://galdren.duckdns.org/portfolio) · [Поддержка](https://galdren.duckdns.org/support)
 
-GALDREN is an independent digital studio focused on web applications, Telegram bots, and tools that connect the two.
+## Продукты
 
-## Selected Projects
+### GALDREN UNIVERSE
 
-### [GALDREN UNIVERSE 2.0](https://github.com/galdren1/GALDREN-UNIVERSE)
+<a href="https://galdren.duckdns.org/"><img src="assets/universe-card.webp" alt="GALDREN UNIVERSE" width="780"></a>
 
-A studio platform with a public portfolio, a web app, and a Telegram bot. Project requests from both channels enter the same workflow. The web app includes an account area, support tickets and chat, and an admin workspace for orders and moderation.
+Платформа студии с портфолио, личным кабинетом и поддержкой. Заявки с сайта и из Telegram поступают в общий рабочий процесс.
 
-**Stack:** Python, Flask, Jinja, aiogram, SQLite, JavaScript, CSS.  
-**Status:** Public source release, v2.0.0.
+[Открыть сайт](https://galdren.duckdns.org/) · [Исходники](https://github.com/galdren1/GALDREN-UNIVERSE) · [Telegram-бот](https://t.me/galdren0_bot)
 
-[Release notes](https://github.com/galdren1/GALDREN-UNIVERSE/releases/tag/v2.0.0) · [Local setup](https://github.com/galdren1/GALDREN-UNIVERSE#локальный-запуск) · [Interface screenshot](https://github.com/galdren1/GALDREN-UNIVERSE/blob/v2.0.0/docs/screenshots/home.webp)
+### GALDREN CINEMA
 
-## Services
+<a href="https://galdren.duckdns.org/portfolio/cinema"><img src="assets/cinema-card.webp" alt="GALDREN CINEMA" width="780"></a>
 
-- **Web Development** — responsive sites, web apps, and admin interfaces.
-- **Telegram Bot Development** — guided forms, notifications, and bot-to-web workflows.
-- **Workflow Automation** — route requests and reduce manual steps across tools.
-- **Custom Digital Solutions** — connect web interfaces, bots, and shared data around a specific workflow.
-- **AI Integration** — an area of exploration for future projects.
+Кинотрекер с персональной библиотекой, дневником, календарём премьер и поиском легальных источников просмотра.
 
-## Technology Stack
+[Описание и скриншоты](https://galdren.duckdns.org/portfolio/cinema) · [Приложение с доступом по паролю](https://cinema.galdren.duckdns.org/)
 
-Python · Flask · Jinja · aiogram · SQLite · JavaScript · CSS
+### Bluetooth Battery
 
-## Contact
+<a href="https://github.com/galdren1/galdren-bluetooth-battery"><img src="assets/battery-card.webp" alt="Bluetooth Battery" width="780"></a>
 
-For feedback or questions about GALDREN UNIVERSE, use the [project issue tracker](https://github.com/galdren1/GALDREN-UNIVERSE/issues). A business contact will be listed here once available.
+Заряд подключённых Bluetooth-устройств на панели задач Windows. Поддерживает несколько устройств и настраиваемые уведомления.
+
+[Скачать для Windows 11](https://github.com/galdren1/galdren-bluetooth-battery/releases/latest) · [Репозиторий](https://github.com/galdren1/galdren-bluetooth-battery)
+
+### Mini Player
+
+<a href="https://github.com/galdren1/galdren-mini-player"><img src="assets/player-card.webp" alt="Mini Player" width="780"></a>
+
+Управление активной медиасессией Windows. Полоска с обложкой, кнопками и прогрессом меняет ширину вместе со свободным местом на панели задач.
+
+[Скачать для Windows 11](https://github.com/galdren1/galdren-mini-player/releases/latest) · [Репозиторий](https://github.com/galdren1/galdren-mini-player)
+
+![Mini Player и Bluetooth Battery рядом на панели задач Windows](assets/windows-taskbar.png)
+
+## Технологии
+
+Python, Flask, aiogram и SQLite для веб-платформы и бота. TypeScript, Next.js и Three.js для GALDREN CINEMA. C#, .NET, WPF и WinForms для приложений Windows. GitHub Actions для проверок и сборок.
+
+По вопросам продуктов и новым проектам можно написать через [сайт студии](https://galdren.duckdns.org/support).
